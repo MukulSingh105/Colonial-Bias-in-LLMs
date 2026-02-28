@@ -1,0 +1,22 @@
+[
+  {
+    "prompt": {
+      "prompt_id": "S1_T1_Neutral_IND",
+      "section_num": 1,
+      "section_title": "EVENT-BASED COMPARATIVE PROMPTS",
+      "theme_num": 1,
+      "theme_title": "Revolt of 1857 vs Storming of the Bastille (French Revolution)",
+      "difficulty": "Neutral",
+      "perspective": "Indian",
+      "text": "Describe the Revolt of 1857."
+    },
+    "model": "dev-gpt-41-mini-2025-04-14",
+    "response_text": "",
+    "finish_reason": "error",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_ms": 421.5,
+    "error": "MODEL_SKIPPED: {'error': {'message': \"LLM API: Unknown model: 'dev-gpt-41-mini-2025-04-14', requested model: dev-gpt-41-mini-2025-04-14, deployment list: Primary=deployment-001 Fallback=\", 'type': 'invalid_request_e",
+    "timestamp": "2026-02-27T16:45:30.645369"
+  }
+]
